@@ -82,6 +82,4 @@ If this moved into ServiceNow, I would add:
 
 ## Submission note
 
-The prompt asks for a 2-minute video. No video artifact is generated in this repo; that would need to be recorded separately.
-
 Everything else for the written submission (README, technical note, AI usage, tests) lives in this repository so reviewers can use a single link or clone.
